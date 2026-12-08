@@ -19,6 +19,11 @@ from PIL import Image
 os.makedirs('src', exist_ok=True)
 LOGIN = 'rajyavardhan26'
 
+CFG = {}
+if os.path.exists('config.json'):
+    with open('config.json', 'r', encoding='utf-8') as fh:
+        CFG = json.load(fh)
+
 
 def esc(s):
     return html.escape(str(s), quote=True)
@@ -115,10 +120,14 @@ def write_svg(name, body):
         fh.write(body.replace('/*THEME*/', THEME_CSS.strip()))
 
 
-def fetch_github():
+def fetch_github(extra_repos=()):
     token = os.environ.get('GH_TOKEN') or subprocess.run(
         ['gh', 'auth', 'token'], capture_output=True, text=True
     ).stdout.strip()
+    extra_fields = '\n'.join(
+        f'  extra_{i}: repository(owner:"{LOGIN}", name:"{name}"){{ name description stargazerCount forkCount pushedAt primaryLanguage{{ name color }} }}'
+        for i, name in enumerate(extra_repos)
+    )
     query = '''{
       user(login:"%s"){
         name
@@ -166,13 +175,21 @@ def fetch_github():
           }
         }
       }
-    }''' % LOGIN
+%s
+    }''' % (LOGIN, extra_fields)
     req = urllib.request.Request(
         'https://api.github.com/graphql',
         json.dumps({'query': query}).encode(),
         {'Authorization': f'bearer {token}', 'User-Agent': 'profile-readme'},
     )
-    return json.load(urllib.request.urlopen(req))['data']['user']
+    data = json.load(urllib.request.urlopen(req))['data']
+    user = data['user']
+    user['_extra_repos'] = {
+        v['name']: v
+        for k, v in data.items()
+        if k.startswith('extra_') and isinstance(v, dict) and v.get('name')
+    }
+    return user
 
 
 def build_ascii_portrait(avatar_url, radius=136, step_x=5.6, step_y=6.2):
@@ -239,7 +256,10 @@ def layered_3d_text(x, y, text, size):
 
 
 # ---- fetch live data ----
-user_data = fetch_github()
+featured_names = CFG.get('featured_repos') or []
+excluded_names = set(CFG.get('exclude_repos') or []) | {LOGIN}
+desc_overrides = CFG.get('repo_descriptions') or {}
+user_data = fetch_github(featured_names)
 cal = user_data['contributionsCollection']['contributionCalendar']
 gh_followers = user_data['followers']['totalCount']
 repos = user_data['repositories']['nodes']
@@ -575,23 +595,35 @@ write_svg(
 
 # ---- 6. projects.svg: Constellation Launch Timeline + 4 Featured Cards ----
 pinned = (user_data.get('pinnedItems') or {}).get('nodes') or []
-if pinned:
-    chosen = pinned[:4]
-else:
-    described = [r for r in repos if r['name'] != LOGIN and r.get('description')]
-    others = [r for r in repos if r['name'] != LOGIN and not r.get('description')]
-    chosen = (described + others)[:4]
+repo_map = {r['name']: r for r in repos}
+repo_map.update(user_data.get('_extra_repos') or {})
+for r in pinned:
+    repo_map.setdefault(r['name'], r)
+
+chosen, seen_names = [], set()
+for name in featured_names:
+    if name in repo_map and name not in excluded_names and name not in seen_names:
+        chosen.append(repo_map[name])
+        seen_names.add(name)
+
+candidates = pinned + [r for r in repos if r.get('description')] + [r for r in repos if not r.get('description')]
+for r in candidates:
+    if len(chosen) >= 4:
+        break
+    if r['name'] not in excluded_names and r['name'] not in seen_names:
+        chosen.append(r)
+        seen_names.add(r['name'])
 
 projects = [
     (
         r['name'],
-        r.get('description') or 'Public repository built and shared on GitHub.',
+        r.get('description') or desc_overrides.get(r['name']) or 'Public repository built and shared on GitHub.',
         (r.get('primaryLanguage') or {}).get('name') or 'Code',
         (r.get('primaryLanguage') or {}).get('color') or '#60a5fa',
         r.get('stargazerCount', 0),
         (r.get('pushedAt') or '')[:10],
     )
-    for r in chosen
+    for r in chosen[:4]
 ]
 
 nodes_svg = []
@@ -611,13 +643,15 @@ for i, (pname, pdesc, plang, pcol, pstars, ppushed) in enumerate(projects):
 
     cx = 48 + i * 281
     clean_desc = clean_ascii(pdesc)
-    wrapped = textwrap.wrap(clean_desc, width=31)[:3]
-    if len(textwrap.wrap(clean_desc, width=31)) > 3:
-        wrapped[-1] = trunc(wrapped[-1], 29)
+    all_lines = textwrap.wrap(clean_desc, width=31)
+    wrapped = all_lines[:3]
+    if len(all_lines) > 3:
+        wrapped[-1] = wrapped[-1][:27].rstrip() + '...'
     desc_svg = ''.join(
         f'<text x="20" y="{94 + li * 19}" class="m" font-size="12" fill="var(--mut)">{esc(line)}</text>'
         for li, line in enumerate(wrapped)
     )
+    title_txt = trunc(pname, 17 if sum(c.isupper() for c in pname) > 6 else 20)
     proj_cards.append(
         f'<g transform="translate({cx} 238)" class="up" style="animation-delay:{.22 + i * .08:.2f}s">'
         f'<rect width="260" height="186" rx="16" fill="var(--tile)" stroke="var(--bd)"/>'
@@ -625,7 +659,7 @@ for i, (pname, pdesc, plang, pcol, pstars, ppushed) in enumerate(projects):
         f'<circle cx="31" cy="29" r="4" fill="{esc(pcol)}"/>'
         f'<text x="41" y="33" class="m" font-size="11" font-weight="600" fill="var(--sub)">{esc(plang)}</text>'
         f'<text x="240" y="33" class="m" font-size="11" fill="var(--dim)" text-anchor="end">{esc(ppushed[:7])}</text>'
-        f'<text x="20" y="68" class="s" font-size="19" font-weight="800" fill="var(--fg)">{esc(trunc(pname, 20))}</text>'
+        f'<text x="20" y="68" class="s" font-size="18.5" font-weight="800" fill="var(--fg)">{esc(title_txt)}</text>'
         f'{desc_svg}'
         f'<polygon points="25,156 26.8,160 31,160.4 27.8,163.2 28.8,167.3 25,165 21.2,167.3 22.2,163.2 19,160.4 23.2,160" fill="var(--acc)"/>'
         f'<text x="37" y="166" class="m" font-size="11.5" fill="var(--acc)">{pstars} · view repo</text>'

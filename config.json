@@ -1,5 +1,17 @@
 {
   "github_goal": 50,
   "linkedin_followers": 0,
-  "linkedin_goal": 500
+  "linkedin_goal": 500,
+  "featured_repos": [
+    "A3-PS023-TC246",
+    "architech-ai",
+    "TRAKIFY-UNIFIED-TRACKER-",
+    "Diabetes-Diagnostic-Assistant-CLI"
+  ],
+  "exclude_repos": [
+    "Movie-Recommendation-System"
+  ],
+  "repo_descriptions": {
+    "A3-PS023-TC246": "Minimal two-node cloud hypervisor & VM controller for KVM-capable Linux hosts."
+  }
 }

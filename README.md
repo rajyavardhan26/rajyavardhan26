@@ -23,7 +23,7 @@
 
 <a href="https://github.com/rajyavardhan26?tab=repositories" target="_blank" rel="noopener noreferrer"><img src="img/projects.svg" width="100%" alt="Featured GitHub project constellation and launch sequence"></a>
 
-<p align="center"><sub>Explore all public repositories on <a href="https://github.com/rajyavardhan26?tab=repositories">GitHub →</a></sub></p>
+<p align="center"><sub>Explore: <a href="https://github.com/rajyavardhan26/A3-PS023-TC246">A3-PS023-TC246</a> · <a href="https://github.com/rajyavardhan26/architech-ai">architech-ai</a> · <a href="https://github.com/rajyavardhan26/TRAKIFY-UNIFIED-TRACKER-">TRAKIFY-UNIFIED-TRACKER-</a> · <a href="https://github.com/rajyavardhan26/Diabetes-Diagnostic-Assistant-CLI">Diabetes-Diagnostic-Assistant-CLI</a></sub></p>
 
 <a href="https://github.com/rajyavardhan26?tab=repositories" target="_blank" rel="noopener noreferrer"><img src="img/now.svg" width="100%" alt="Currently shipping on GitHub"></a>
 
