@@ -1,19 +1,27 @@
-## Hi there  rajya vardhan  👋
-# 💫 About Me:
-🚀 I’m a curious and self-driven student passionate about technology, innovation, and continuous learning. Currently exploring fields like Artificial Intelligence, Machine Learning, and Cloud Computing, I’m building a strong foundation in Python programming and hands-on technical projects.<br><br>💡 I enjoy transforming ideas into real-world applications — whether that’s coding small automation tools, learning through hackathons. My focus is on learning by doing, improving a little every day, and becoming an engineer who builds solutions that matter.<br><br>📚 Alongside tech, I’m also developing a mindset for growth — through books, investing basics, and productivity systems like Notion — to balance both skill and discipline.<br><br>⚙️ Interests: AI/ML, Cloud Development, Problem Solving, Open Source Projects, Hackathons<br><br>🌱 Currently learning: Advanced Python, Machine Learning fundamentals, and building projects to showcase my skills.
+<a href="https://github.com/rajyavardhan26" target="_blank" rel="noopener noreferrer"><img src="img/hero.svg" width="100%" alt="Hi, I'm Rajya. Student Developer exploring AI & ML, LLMs, Python, and Cloud Computing."></a>
 
+<p align="center">
+  <a href="https://github.com/rajyavardhan26" target="_blank" rel="noopener noreferrer"><img src="img/btn-github.svg" height="40" alt="GitHub @rajyavardhan26"></a>
+  <a href="https://www.linkedin.com/in/rajya-vardhan-a15075376" target="_blank" rel="noopener noreferrer"><img src="img/btn-linkedin.svg" height="40" alt="LinkedIn @rajya-vardhan"></a>
+  <a href="https://instagram.com/rajyavardhan_26" target="_blank" rel="noopener noreferrer"><img src="img/btn-instagram.svg" height="40" alt="Instagram @rajyavardhan_26"></a>
+  <a href="mailto:rajyavardhan200@gmail.com" target="_blank" rel="noopener noreferrer"><img src="img/btn-email.svg" height="40" alt="Email rajyavardhan200@gmail.com"></a>
+</p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/rajyavardhan_26) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in//rajya-vardhan-a15075376) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rajyavardhan200@gamil.com) 
+<img src="img/stats.svg" width="100%" alt="My GitHub numbers">
+<a href="https://github.com/rajyavardhan26?tab=repositories" target="_blank" rel="noopener noreferrer"><img src="img/now.svg" width="100%" alt="Currently shipping"></a>
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=rajyavardhan26&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=rajyavardhan26&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=rajyavardhan26&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p>
+  <a href="https://www.linkedin.com/in/rajya-vardhan-a15075376" target="_blank" rel="noopener noreferrer"><img src="img/follow-li.svg" width="49%" alt="LinkedIn, connect"></a>
+  <a href="https://github.com/rajyavardhan26" target="_blank" rel="noopener noreferrer"><img src="img/follow-gh.svg" width="49%" alt="GitHub followers, follow"></a>
+</p>
 
----
-[![](https://visitcount.itsvg.in/api?id=rajyavardhan26&icon=0&color=0)](https://visitcount.itsvg.in)
+<img src="img/langs.svg" width="100%" alt="Top languages across public repositories">
+<img src="img/radar.svg" width="100%" alt="Skill radar across AI & ML, Data & Viz, Cloud & Growth, and Python & Dev">
+<a href="https://github.com/rajyavardhan26?tab=repositories" target="_blank" rel="noopener noreferrer"><img src="img/projects.svg" width="100%" alt="Featured GitHub projects"></a>
+<img src="img/heatmap.svg" width="100%" alt="Contributions per day, last 6 months">
+<img src="img/months.svg" width="100%" alt="Contributions per month, last 12 months">
+<img src="img/terminal.svg" width="100%" alt="whoami, stack, and focus">
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<a href="mailto:rajyavardhan200@gmail.com" target="_blank" rel="noopener noreferrer"><img src="img/banner.svg" width="100%" alt="Open to AI/ML, Python, Cloud & hackathon collaborations"></a>
+
+<p align="center"><sub>numbers redrawn every night by a GitHub Action · <a href="https://github.com/rajyavardhan26" target="_blank" rel="noopener noreferrer">@rajyavardhan26</a></sub></p>

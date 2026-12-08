@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Hi, I&#x27;m Rajya Vardhan. Student Developer building AI/ML, Python &amp; Cloud projects.">
+<style>
+/*FONTS*/
+:root{
+  --bg:#0b0b0e;--dot:#1b1b22;--bd:#26262f;--bd2:#32323d;--tile:#131318;--term:#0f0f14;
+  --fg:#f5f5f2;--sub:#c4c4cc;--mut:#9c9ca6;--dim:#7a7a85;
+  --acc:#ff6b00;--acc-fg:#0b0b0e;--acc-sub:#3a1d06;
+  --bar:#2c2c35;--track:#1c1c23;
+  --c0:#16161c;--c0t:#3a3a44;--c1:#4a2206;--c1t:#f8be94;--c2:#8c3d04;--c2t:#f5f5f2;--c3:#cc5600;--c3t:#0b0b0e;--c4:#ff6b00;--c4t:#0b0b0e;
+}
+@media (prefers-color-scheme:light){
+  :root{
+    --bg:#faf9f7;--dot:#e7e4df;--bd:#dad6cf;--bd2:#cac4bc;--tile:#f1efeb;--term:#ffffff;
+    --fg:#111114;--sub:#45454d;--mut:#5e5e68;--dim:#787882;
+    --acc:#ff6b00;--acc-fg:#0b0b0e;--acc-sub:#3a1d06;
+    --bar:#d6d2ca;--track:#e5e2dc;
+    --c0:#eceae4;--c0t:#9a9aa2;--c1:#ffd8ba;--c1t:#5c2800;--c2:#ffb074;--c2t:#3b1800;--c3:#ff8733;--c3t:#0b0b0e;--c4:#ff6b00;--c4t:#0b0b0e;
+  }
+}
+.s{font-family:'SG',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:'JB',ui-monospace,SFMono-Regular,Menlo,monospace}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(12px)}}
+.st{transform-box:fill-box;transform-origin:center;animation:st .6s cubic-bezier(.34,1.56,.64,1) .7s both}@keyframes st{from{opacity:0;transform:rotate(-14deg) scale(.6)}}.spin{transform-box:fill-box;transform-origin:center;animation:sp 48s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}.pulse{animation:pu 2.4s ease-in-out infinite}@keyframes pu{0%,100%{opacity:.4}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><pattern id="g" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="var(--dot)"/></pattern></defs><rect width="1200" height="300" rx="22" fill="var(--bg)"/><rect width="1200" height="300" rx="22" fill="url(#g)"/><rect x=".5" y=".5" width="1199" height="299" rx="21.5" fill="none" stroke="var(--bd)"/>
+<g transform="translate(108,150)" opacity=".7">
+  <g class="spin">
+    <polygon points="0,-92 80,-46 80,46 0,92 -80,46 -80,-46" fill="none" stroke="var(--bd2)" stroke-width="1.4"/>
+    <polygon points="0,-64 55,-32 55,32 0,64 -55,32 -55,-32" fill="none" stroke="var(--bd)" stroke-width="1" stroke-dasharray="4 4"/>
+    <line x1="0" y1="-92" x2="0" y2="92" stroke="var(--bd)" stroke-width="1"/>
+    <line x1="-80" y1="-46" x2="80" y2="46" stroke="var(--bd)" stroke-width="1"/>
+    <line x1="80" y1="-46" x2="-80" y2="46" stroke="var(--bd)" stroke-width="1"/>
+    <circle cx="0" cy="-92" r="3.5" fill="var(--acc)" class="pulse"/>
+    <circle cx="80" cy="46" r="3.5" fill="var(--acc)" class="pulse" style="animation-delay:.8s"/>
+    <circle cx="-80" cy="46" r="3.5" fill="var(--bd2)"/>
+  </g>
+</g>
+<g class="up" transform="translate(108,150)">
+  <rect x="-36" y="-36" width="72" height="72" rx="18" fill="var(--tile)" stroke="var(--acc)" stroke-width="2"/>
+  <text x="0" y="10" class="s" font-size="30" font-weight="800" letter-spacing="-1" fill="var(--fg)" text-anchor="middle">R<tspan fill="var(--acc)">V</tspan></text>
+</g>
+<text x="206" y="118" class="s up" font-size="68" font-weight="800" letter-spacing="-2.4" fill="var(--fg)" style="animation-delay:.1s">Hi, I&apos;m</text>
+<rect x="410" y="60" width="210" height="76" rx="12" fill="var(--acc)" class="up" style="animation-delay:.2s"/>
+<text x="515" y="118" class="s up" font-size="68" font-weight="800" letter-spacing="-2.4" fill="var(--acc-fg)" text-anchor="middle" style="animation-delay:.2s">Rajya</text>
+<text x="208" y="176" class="s up" font-size="22" fill="var(--sub)" style="animation-delay:.3s">Student Developer exploring AI &amp; ML, LLMs, Python, and Cloud Computing.</text>
+<g class="up" style="animation-delay:0.45s"><rect x="208" y="214" width="148" height="36" rx="18" fill="var(--tile)" stroke="var(--acc)"/><text x="223" y="237" class="m" font-size="14" fill="var(--fg)">AI &amp; ML · LLMs</text></g><g class="up" style="animation-delay:0.53s"><rect x="368" y="214" width="282" height="36" rx="18" fill="var(--tile)" stroke="var(--bd2)"/><text x="383" y="237" class="m" font-size="14" fill="var(--fg)">Python · scikit-learn · MLflow</text></g><g class="up" style="animation-delay:0.61s"><rect x="662" y="214" width="181" height="36" rx="18" fill="var(--tile)" stroke="var(--bd2)"/><text x="677" y="237" class="m" font-size="14" fill="var(--fg)">Cloud · Hackathons</text></g>
+<g class="st"><g transform="rotate(-4 1032 70)"><rect x="920" y="44" width="224" height="50" rx="10" fill="var(--acc)"/><text x="1032" y="76" class="m" font-size="18" font-weight="700" fill="var(--acc-fg)" text-anchor="middle">@rajyavardhan26</text></g></g>
+</svg>

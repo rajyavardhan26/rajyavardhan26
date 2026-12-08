@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Top languages across public repositories: Python 74%, Kotlin 20%, JavaScript 4%, Shell 2%, CSS 1%, HTML 0%">
+<style>
+/*FONTS*/
+:root{
+  --bg:#0b0b0e;--dot:#1b1b22;--bd:#26262f;--bd2:#32323d;--tile:#131318;--term:#0f0f14;
+  --fg:#f5f5f2;--sub:#c4c4cc;--mut:#9c9ca6;--dim:#7a7a85;
+  --acc:#ff6b00;--acc-fg:#0b0b0e;--acc-sub:#3a1d06;
+  --bar:#2c2c35;--track:#1c1c23;
+  --c0:#16161c;--c0t:#3a3a44;--c1:#4a2206;--c1t:#f8be94;--c2:#8c3d04;--c2t:#f5f5f2;--c3:#cc5600;--c3t:#0b0b0e;--c4:#ff6b00;--c4t:#0b0b0e;
+}
+@media (prefers-color-scheme:light){
+  :root{
+    --bg:#faf9f7;--dot:#e7e4df;--bd:#dad6cf;--bd2:#cac4bc;--tile:#f1efeb;--term:#ffffff;
+    --fg:#111114;--sub:#45454d;--mut:#5e5e68;--dim:#787882;
+    --acc:#ff6b00;--acc-fg:#0b0b0e;--acc-sub:#3a1d06;
+    --bar:#d6d2ca;--track:#e5e2dc;
+    --c0:#eceae4;--c0t:#9a9aa2;--c1:#ffd8ba;--c1t:#5c2800;--c2:#ffb074;--c2t:#3b1800;--c3:#ff8733;--c3t:#0b0b0e;--c4:#ff6b00;--c4t:#0b0b0e;
+  }
+}
+.s{font-family:'SG',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:'JB',ui-monospace,SFMono-Regular,Menlo,monospace}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(12px)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><pattern id="g" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="var(--dot)"/></pattern></defs><rect width="1200" height="280" rx="22" fill="var(--bg)"/><rect width="1200" height="280" rx="22" fill="url(#g)"/><rect x=".5" y=".5" width="1199" height="279" rx="21.5" fill="none" stroke="var(--bd)"/>
+<text x="48" y="72" class="s up" font-size="34" font-weight="800" letter-spacing="-1" fill="var(--fg)">Languages</text>
+<text x="1152" y="70" class="m up" font-size="14" fill="var(--dim)" text-anchor="end">across 9 public repos</text>
+<rect x="48.0" y="110" width="810.9" height="18" rx="6" fill="#3572A5" class="up" style="animation-delay:0.15s"/><rect x="861.9" y="110" width="216.8" height="18" fill="#A97BFF" class="up" style="animation-delay:0.21s"/><rect x="1081.7" y="110" width="40.3" height="18" fill="#f1e05a" class="up" style="animation-delay:0.27s"/><rect x="1125.0" y="110" width="17.0" height="18" fill="#89e051" class="up" style="animation-delay:0.33s"/><rect x="1145.0" y="110" width="4.0" height="18" fill="#663399" class="up" style="animation-delay:0.39s"/><rect x="1151.2" y="110" width="4.0" height="18" rx="6" fill="#e34c26" class="up" style="animation-delay:0.45s"/>
+<g class="up" style="animation-delay:0.25s"><rect x="48" y="158" width="356" height="40" rx="12" fill="var(--tile)" stroke="var(--bd)"/><circle cx="68" cy="178" r="6" fill="#3572A5"/><text x="84" y="183" class="m" font-size="15" font-weight="700" fill="var(--fg)">Python</text><text x="386" y="183" class="m" font-size="14" fill="var(--mut)" text-anchor="end">73.7%</text></g><g class="up" style="animation-delay:0.31s"><rect x="420" y="158" width="356" height="40" rx="12" fill="var(--tile)" stroke="var(--bd)"/><circle cx="440" cy="178" r="6" fill="#A97BFF"/><text x="456" y="183" class="m" font-size="15" font-weight="700" fill="var(--fg)">Kotlin</text><text x="758" y="183" class="m" font-size="14" fill="var(--mut)" text-anchor="end">19.9%</text></g><g class="up" style="animation-delay:0.37s"><rect x="792" y="158" width="356" height="40" rx="12" fill="var(--tile)" stroke="var(--bd)"/><circle cx="812" cy="178" r="6" fill="#f1e05a"/><text x="828" y="183" class="m" font-size="15" font-weight="700" fill="var(--fg)">JavaScript</text><text x="1130" y="183" class="m" font-size="14" fill="var(--mut)" text-anchor="end">3.9%</text></g><g class="up" style="animation-delay:0.43s"><rect x="48" y="210" width="356" height="40" rx="12" fill="var(--tile)" stroke="var(--bd)"/><circle cx="68" cy="230" r="6" fill="#89e051"/><text x="84" y="235" class="m" font-size="15" font-weight="700" fill="var(--fg)">Shell</text><text x="386" y="235" class="m" font-size="14" fill="var(--mut)" text-anchor="end">1.8%</text></g><g class="up" style="animation-delay:0.49s"><rect x="420" y="210" width="356" height="40" rx="12" fill="var(--tile)" stroke="var(--bd)"/><circle cx="440" cy="230" r="6" fill="#663399"/><text x="456" y="235" class="m" font-size="15" font-weight="700" fill="var(--fg)">CSS</text><text x="758" y="235" class="m" font-size="14" fill="var(--mut)" text-anchor="end">0.6%</text></g><g class="up" style="animation-delay:0.55s"><rect x="792" y="210" width="356" height="40" rx="12" fill="var(--tile)" stroke="var(--bd)"/><circle cx="812" cy="230" r="6" fill="#e34c26"/><text x="828" y="235" class="m" font-size="15" font-weight="700" fill="var(--fg)">HTML</text><text x="1130" y="235" class="m" font-size="14" fill="var(--mut)" text-anchor="end">0.1%</text></g>
+</svg>
