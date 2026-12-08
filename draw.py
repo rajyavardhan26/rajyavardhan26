@@ -14,7 +14,7 @@ import subprocess
 import textwrap
 import urllib.request
 from collections import defaultdict
-from PIL import Image
+from PIL import Image, ImageEnhance, ImageOps
 
 os.makedirs('src', exist_ok=True)
 LOGIN = 'rajyavardhan26'
@@ -192,8 +192,8 @@ def fetch_github(extra_repos=()):
     return user
 
 
-def build_ascii_portrait(avatar_url, radius=136, step_x=5.6, step_y=6.2):
-    """Fetch GitHub avatar and convert a circular crop into colored ASCII SVG text elements."""
+def build_ascii_portrait(avatar_url, radius=136, step_x=5.2, step_y=5.8):
+    """Fetch GitHub avatar and convert a circular crop into vivid colored ASCII SVG text elements."""
     try:
         req = urllib.request.Request(avatar_url, headers={'User-Agent': 'profile-readme'})
         raw = urllib.request.urlopen(req, timeout=15).read()
@@ -201,36 +201,45 @@ def build_ascii_portrait(avatar_url, radius=136, step_x=5.6, step_y=6.2):
     except Exception:
         return ''
 
+    # Trim outer border padding slightly so circular avatars fill the orbital ring edge-to-edge
+    w, h = im.size
+    inset = int(min(w, h) * 0.08)
+    if inset > 0:
+        im = im.crop((inset, inset, w - inset, h - inset))
+
+    # Enhance local contrast & color saturation so dark/moody avatars read vividly in ASCII
+    im = ImageOps.autocontrast(im, cutoff=2)
+    im = ImageEnhance.Contrast(im).enhance(1.3)
+    im = ImageEnhance.Color(im).enhance(1.35)
+
     cols = int((radius * 2) / step_x)
     rows = int((radius * 2) / step_y)
     im = im.resize((cols, rows), Image.Resampling.LANCZOS)
     px = im.load()
 
-    ramp = ' .:-=+*#%@'
+    ramp = ':=+*#%@'
     cx = (cols - 1) / 2.0
     cy = (rows - 1) / 2.0
     out = []
     for r in range(rows):
-        y = r * step_y - radius + step_y * 0.5
+        y = r * step_y - radius + step_y * 0.65
         for c in range(cols):
             nx = (c - cx) / (cols / 2.0)
             ny = (r - cy) / (rows / 2.0)
             dist2 = nx * nx + ny * ny
-            if dist2 > 0.94:
+            if dist2 > 0.95:
                 continue
             red, green, blue = px[c, r]
             lum = (0.299 * red + 0.587 * green + 0.114 * blue) / 255.0
-            # Boost contrast slightly so facial contours read crisply in ASCII
-            lum_adj = min(1.0, max(0.0, (lum - 0.08) * 1.15))
-            ch = ramp[min(len(ramp) - 1, int(lum_adj * (len(ramp) - 1)))]
-            if ch == ' ':
-                ch = '.'
-            # Gently lift very dark tones so dark hair/shadows stay visible against #080c18
-            rr = min(255, int(red * 1.05 + 16))
-            gg = min(255, int(green * 1.05 + 20))
-            bb = min(255, int(blue * 1.05 + 28))
-            fade = 1.0 if dist2 < 0.72 else max(0.35, 1.0 - (dist2 - 0.72) / 0.24)
-            x = c * step_x - radius + step_x * 0.15
+            # Gamma-lift luminance so dark hair, hoodies, and night-sky avatars stay detailed
+            lum_gamma = lum ** 0.48
+            ch = ramp[min(len(ramp) - 1, int(lum_gamma * (len(ramp) - 1)))]
+            # Preserve hue while strongly lifting dark shadows above the #090e1c lens backdrop
+            rr = min(255, int((red / 255.0) ** 0.45 * 225 + 26))
+            gg = min(255, int((green / 255.0) ** 0.45 * 225 + 26))
+            bb = min(255, int((blue / 255.0) ** 0.45 * 225 + 32))
+            fade = 1.0 if dist2 < 0.78 else max(0.45, 1.0 - (dist2 - 0.78) / 0.20)
+            x = c * step_x - radius + step_x * 0.12
             op_attr = '' if fade > 0.96 else f' opacity="{fade:.2f}"'
             out.append(
                 f'<text x="{x:.1f}" y="{y:.1f}" fill="#{rr:02x}{gg:02x}{bb:02x}"{op_attr}>{esc(ch)}</text>'
@@ -371,7 +380,7 @@ write_svg(
   </g>
   <circle r="138" fill="#090e1c" stroke="var(--bd2)" stroke-width="1.5"/>
   <g clip-path="url(#pclip)">
-    <g class="portrait m" font-size="5.7" font-weight="600">{ascii_portrait}</g>
+    <g class="portrait m" font-size="6.1" font-weight="700">{ascii_portrait}</g>
     <line class="scan" x1="-140" y1="0" x2="140" y2="0" stroke="url(#aurH)" stroke-width="2.2"/>
   </g>
 </g>
