@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 356" width="1200" height="356" role="img" aria-label="Current focus: AI &amp; LLMs, Python &amp; Systems, Cloud &amp; Craft.">
+<style>
+/*FONTS*/
+:root{
+  --bg:#080c18;--bg2:#0d1326;--tile:#0f172a;--term:#090e1c;--grid:#16223d;
+  --bd:#1e2c4d;--bd2:#2f4575;--fg:#edf4ff;--sub:#b8c7e0;--mut:#8a9bb9;--dim:#5f7296;
+  --acc:#60a5fa;--acc2:#a78bfa;--acc3:#38bdf8;--acc-fg:#060a14;--acc-sub:#111d38;
+  --bar:#1f2e4f;--track:#121c33;
+  --c0:#10182b;--c1:#1a365d;--c1t:#bfdbfe;--c2:#2563eb;--c2t:#edf4ff;--c3:#60a5fa;--c3t:#060a14;--c4:#a78bfa;--c4t:#060a14;
+}
+@media (prefers-color-scheme:light){
+  :root{
+    --bg:#f7f9fc;--bg2:#ffffff;--tile:#ffffff;--term:#f1f5f9;--grid:#e2e8f0;
+    --bd:#d7e1ef;--bd2:#b7c6dc;--fg:#0f172a;--sub:#334155;--mut:#475569;--dim:#64748b;
+    --acc:#2563eb;--acc2:#7c3aed;--acc3:#0284c7;--acc-fg:#ffffff;--acc-sub:#dbeafe;
+    --bar:#cbd5e1;--track:#e2e8f0;
+    --c0:#e8eef6;--c1:#bfdbfe;--c1t:#1e3a8a;--c2:#60a5fa;--c2t:#0f172a;--c3:#3b82f6;--c3t:#ffffff;--c4:#7c3aed;--c4t:#ffffff;
+  }
+}
+.s{font-family:'SG',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:'JB',ui-monospace,SFMono-Regular,Menlo,monospace}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+.pulse{animation:pulse 3.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.orbit{animation:orbit 44s linear infinite}
+@keyframes orbit{to{transform:rotate(360deg)}}
+.orbit-rev{animation:orbitRev 34s linear infinite}
+@keyframes orbitRev{to{transform:rotate(-360deg)}}
+.draw{stroke-dasharray:1;animation:draw 4.5s ease-in-out infinite}@keyframes draw{0%{stroke-dashoffset:1}35%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+  <linearGradient id="aur" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--acc)"/><stop offset="1" stop-color="var(--acc2)"/></linearGradient>
+  <linearGradient id="aurH" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="var(--acc)"/><stop offset=".5" stop-color="var(--acc3)"/><stop offset="1" stop-color="var(--acc2)"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="var(--grid)" stroke-width="1"/></pattern>
+  <radialGradient id="halo" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="var(--acc)" stop-opacity=".22"/><stop offset=".6" stop-color="var(--acc2)" stop-opacity=".08"/><stop offset="1" stop-color="var(--acc)" stop-opacity="0"/></radialGradient>
+  <radialGradient id="halo2" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="var(--acc2)" stop-opacity=".18"/><stop offset="1" stop-color="var(--acc2)" stop-opacity="0"/></radialGradient>
+</defs><rect width="1200" height="356" rx="24" fill="var(--bg)"/><rect width="1200" height="356" rx="24" fill="url(#grid)" opacity=".75"/><circle cx="600" cy="180" r="380" fill="url(#halo)"/><rect x=".75" y=".75" width="1198.5" height="354.5" rx="23.25" fill="none" stroke="var(--bd)"/>
+<text x="48" y="44" class="m up" font-size="12" font-weight="600" letter-spacing="3" fill="var(--acc)">CURRENT FOCUS</text>
+<text x="1152" y="44" class="m up" font-size="12" fill="var(--dim)" text-anchor="end">3 active pillars</text>
+<text x="48" y="84" class="s up" font-size="34" font-weight="800" letter-spacing="-1" fill="var(--fg)" style="animation-delay:.06s">What moves the work</text><g transform="translate(48 112)" class="up" style="animation-delay:0.14s"><rect width="352" height="206" rx="18" fill="var(--tile)" stroke="var(--bd)"/><text x="24" y="48" class="m" font-size="28" font-weight="800" fill="url(#aur)">01</text><circle cx="290" cy="64" r="26" fill="none" stroke="var(--acc)" stroke-opacity=".42" stroke-width="1.4" stroke-dasharray="6 4" class="orbit" style="transform-origin:290px 64px"/>
+           <circle cx="290" cy="64" r="6" fill="var(--acc)" class="pulse"/>
+           <circle cx="268" cy="48" r="3.5" fill="var(--acc2)"/><circle cx="312" cy="80" r="3.5" fill="var(--acc3)"/>
+           <path d="M268 48 L290 64 L312 80" fill="none" stroke="url(#aurH)" stroke-width="1.6" class="draw" pathLength="1"/><text x="24" y="96" class="s" font-size="22" font-weight="800" fill="var(--fg)">AI &amp; LLMs</text><text x="24" y="120" class="m" font-size="13" font-weight="600" fill="var(--acc)">Multi-agent orchestration &amp; ML</text><text x="24" y="152" class="m" font-size="12.5" fill="var(--mut)">Building practical LLM workflows,</text><text x="24" y="172" class="m" font-size="12.5" fill="var(--mut)">scikit-learn models &amp; MLflow tracking.</text></g><g transform="translate(424 112)" class="up" style="animation-delay:0.22s"><rect width="352" height="206" rx="18" fill="var(--tile)" stroke="var(--bd)"/><text x="24" y="48" class="m" font-size="28" font-weight="800" fill="url(#aur)">02</text><rect x="266" y="42" width="48" height="44" rx="10" fill="var(--bg2)" stroke="var(--bd2)"/>
+           <path d="M278 58 L286 64 L278 70 M291 70 H302" fill="none" stroke="var(--acc)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="draw" pathLength="1"/><text x="24" y="96" class="s" font-size="22" font-weight="800" fill="var(--fg)">Python &amp; Systems</text><text x="24" y="120" class="m" font-size="13" font-weight="600" fill="var(--acc)">Clean code &amp; real-world tools</text><text x="24" y="152" class="m" font-size="12.5" fill="var(--mut)">Turning ideas into fast CLI tools,</text><text x="24" y="172" class="m" font-size="12.5" fill="var(--mut)">data pipelines &amp; Kotlin/JS apps.</text></g><g transform="translate(800 112)" class="up" style="animation-delay:0.30s"><rect width="352" height="206" rx="18" fill="var(--tile)" stroke="var(--bd)"/><text x="24" y="48" class="m" font-size="28" font-weight="800" fill="url(#aur)">03</text><path d="M266 78 C276 74 282 56 294 54 C304 52 312 44 316 40" fill="none" stroke="url(#aurH)" stroke-width="2.2" stroke-linecap="round" class="draw" pathLength="1"/>
+           <circle cx="316" cy="40" r="4.5" fill="var(--acc2)" class="pulse"/>
+           <circle cx="266" cy="78" r="3.5" fill="var(--acc)"/><text x="24" y="96" class="s" font-size="22" font-weight="800" fill="var(--fg)">Cloud &amp; Craft</text><text x="24" y="120" class="m" font-size="13" font-weight="600" fill="var(--acc)">Shipping in public &amp; hackathons</text><text x="24" y="152" class="m" font-size="12.5" fill="var(--mut)">Exploring cloud architectures, open-</text><text x="24" y="172" class="m" font-size="12.5" fill="var(--mut)">source workflows &amp; daily iteration.</text></g></svg>

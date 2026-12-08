@@ -1,29 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 289 46" width="289" height="46" role="img" aria-label="Instagram">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 293 46" width="293" height="46" role="img" aria-label="Instagram @rajyavardhan_26">
 <style>
 /*FONTS*/
 :root{
-  --bg:#0b0b0e;--dot:#1b1b22;--bd:#26262f;--bd2:#32323d;--tile:#131318;--term:#0f0f14;
-  --fg:#f5f5f2;--sub:#c4c4cc;--mut:#9c9ca6;--dim:#7a7a85;
-  --acc:#ff6b00;--acc-fg:#0b0b0e;--acc-sub:#3a1d06;
-  --bar:#2c2c35;--track:#1c1c23;
-  --c0:#16161c;--c0t:#3a3a44;--c1:#4a2206;--c1t:#f8be94;--c2:#8c3d04;--c2t:#f5f5f2;--c3:#cc5600;--c3t:#0b0b0e;--c4:#ff6b00;--c4t:#0b0b0e;
+  --bg:#080c18;--bg2:#0d1326;--tile:#0f172a;--term:#090e1c;--grid:#16223d;
+  --bd:#1e2c4d;--bd2:#2f4575;--fg:#edf4ff;--sub:#b8c7e0;--mut:#8a9bb9;--dim:#5f7296;
+  --acc:#60a5fa;--acc2:#a78bfa;--acc3:#38bdf8;--acc-fg:#060a14;--acc-sub:#111d38;
+  --bar:#1f2e4f;--track:#121c33;
+  --c0:#10182b;--c1:#1a365d;--c1t:#bfdbfe;--c2:#2563eb;--c2t:#edf4ff;--c3:#60a5fa;--c3t:#060a14;--c4:#a78bfa;--c4t:#060a14;
 }
 @media (prefers-color-scheme:light){
   :root{
-    --bg:#faf9f7;--dot:#e7e4df;--bd:#dad6cf;--bd2:#cac4bc;--tile:#f1efeb;--term:#ffffff;
-    --fg:#111114;--sub:#45454d;--mut:#5e5e68;--dim:#787882;
-    --acc:#ff6b00;--acc-fg:#0b0b0e;--acc-sub:#3a1d06;
-    --bar:#d6d2ca;--track:#e5e2dc;
-    --c0:#eceae4;--c0t:#9a9aa2;--c1:#ffd8ba;--c1t:#5c2800;--c2:#ffb074;--c2t:#3b1800;--c3:#ff8733;--c3t:#0b0b0e;--c4:#ff6b00;--c4t:#0b0b0e;
+    --bg:#f7f9fc;--bg2:#ffffff;--tile:#ffffff;--term:#f1f5f9;--grid:#e2e8f0;
+    --bd:#d7e1ef;--bd2:#b7c6dc;--fg:#0f172a;--sub:#334155;--mut:#475569;--dim:#64748b;
+    --acc:#2563eb;--acc2:#7c3aed;--acc3:#0284c7;--acc-fg:#ffffff;--acc-sub:#dbeafe;
+    --bar:#cbd5e1;--track:#e2e8f0;
+    --c0:#e8eef6;--c1:#bfdbfe;--c1t:#1e3a8a;--c2:#60a5fa;--c2t:#0f172a;--c3:#3b82f6;--c3t:#ffffff;--c4:#7c3aed;--c4t:#ffffff;
   }
 }
 .s{font-family:'SG',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
 .m{font-family:'JB',ui-monospace,SFMono-Regular,Menlo,monospace}
 .up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
-@keyframes up{from{opacity:0;transform:translateY(12px)}}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+.pulse{animation:pulse 3.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.orbit{animation:orbit 44s linear infinite}
+@keyframes orbit{to{transform:rotate(360deg)}}
+.orbit-rev{animation:orbitRev 34s linear infinite}
+@keyframes orbitRev{to{transform:rotate(-360deg)}}
 
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
-<rect x="1" y="1" width="287" height="44" rx="12" fill="var(--tile)" stroke="var(--bd2)"/>
-<text x="22" y="29" class="m" font-size="17" font-weight="700" fill="var(--fg)">Instagram<tspan font-weight="400" fill="var(--mut)" font-size="14" dx="14">@rajyavardhan_26</tspan></text>
+<defs>
+  <linearGradient id="aur" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--acc)"/><stop offset="1" stop-color="var(--acc2)"/></linearGradient>
+  <linearGradient id="aurH" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="var(--acc)"/><stop offset=".5" stop-color="var(--acc3)"/><stop offset="1" stop-color="var(--acc2)"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="var(--grid)" stroke-width="1"/></pattern>
+  <radialGradient id="halo" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="var(--acc)" stop-opacity=".22"/><stop offset=".6" stop-color="var(--acc2)" stop-opacity=".08"/><stop offset="1" stop-color="var(--acc)" stop-opacity="0"/></radialGradient>
+  <radialGradient id="halo2" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="var(--acc2)" stop-opacity=".18"/><stop offset="1" stop-color="var(--acc2)" stop-opacity="0"/></radialGradient>
+</defs><rect x="1" y="1" width="291" height="44" rx="12" fill="var(--tile)" stroke="var(--bd2)"/>
+<text x="22" y="29" class="m" font-size="16" font-weight="700" fill="var(--fg)">Instagram<tspan font-weight="400" font-size="13.5" fill="var(--mut)" fill-opacity="1" dx="14">@rajyavardhan_26</tspan></text>
 </svg>

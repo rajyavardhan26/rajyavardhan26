@@ -1,4 +1,8 @@
-<a href="https://github.com/rajyavardhan26" target="_blank" rel="noopener noreferrer"><img src="img/hero.svg" width="100%" alt="Hi, I'm Rajya. Student Developer exploring AI & ML, LLMs, Python, and Cloud Computing."></a>
+<div align="center">
+
+<p><sub>WOW PROFILE · RAJYAVARDHAN26 · LIVE</sub></p>
+
+<a href="https://github.com/rajyavardhan26" target="_blank" rel="noopener noreferrer"><img src="img/hero.svg" width="100%" alt="Rajya Vardhan .M — Living Identity, 3D wordmark and colored ASCII portrait"></a>
 
 <p align="center">
   <a href="https://github.com/rajyavardhan26" target="_blank" rel="noopener noreferrer"><img src="img/btn-github.svg" height="40" alt="GitHub @rajyavardhan26"></a>
@@ -7,21 +11,26 @@
   <a href="mailto:rajyavardhan200@gmail.com" target="_blank" rel="noopener noreferrer"><img src="img/btn-email.svg" height="40" alt="Email rajyavardhan200@gmail.com"></a>
 </p>
 
-<img src="img/stats.svg" width="100%" alt="My GitHub numbers">
-<a href="https://github.com/rajyavardhan26?tab=repositories" target="_blank" rel="noopener noreferrer"><img src="img/now.svg" width="100%" alt="Currently shipping"></a>
+<img src="img/wordmark.svg" width="100%" alt="3D ASCII wordmark and developer profile terminal">
 
-<p>
-  <a href="https://www.linkedin.com/in/rajya-vardhan-a15075376" target="_blank" rel="noopener noreferrer"><img src="img/follow-li.svg" width="49%" alt="LinkedIn, connect"></a>
-  <a href="https://github.com/rajyavardhan26" target="_blank" rel="noopener noreferrer"><img src="img/follow-gh.svg" width="49%" alt="GitHub followers, follow"></a>
-</p>
+<p><sub>✦ ───────────────────────────── ✦</sub></p>
 
-<img src="img/langs.svg" width="100%" alt="Top languages across public repositories">
-<img src="img/radar.svg" width="100%" alt="Skill radar across AI & ML, Data & Viz, Cloud & Growth, and Python & Dev">
-<a href="https://github.com/rajyavardhan26?tab=repositories" target="_blank" rel="noopener noreferrer"><img src="img/projects.svg" width="100%" alt="Featured GitHub projects"></a>
-<img src="img/heatmap.svg" width="100%" alt="Contributions per day, last 6 months">
-<img src="img/months.svg" width="100%" alt="Contributions per month, last 12 months">
-<img src="img/terminal.svg" width="100%" alt="whoami, stack, and focus">
+</div>
 
-<a href="mailto:rajyavardhan200@gmail.com" target="_blank" rel="noopener noreferrer"><img src="img/banner.svg" width="100%" alt="Open to AI/ML, Python, Cloud & hackathon collaborations"></a>
+<img src="img/highlights.svg" width="100%" alt="Current focus: AI & LLMs, Python & Systems, Cloud & Craft">
 
-<p align="center"><sub>numbers redrawn every night by a GitHub Action · <a href="https://github.com/rajyavardhan26" target="_blank" rel="noopener noreferrer">@rajyavardhan26</a></sub></p>
+<img src="img/stack.svg" width="100%" alt="Technology spectrum across public repositories">
+
+<a href="https://github.com/rajyavardhan26?tab=repositories" target="_blank" rel="noopener noreferrer"><img src="img/projects.svg" width="100%" alt="Featured GitHub project constellation and launch sequence"></a>
+
+<p align="center"><sub>Explore all public repositories on <a href="https://github.com/rajyavardhan26?tab=repositories">GitHub →</a></sub></p>
+
+<a href="https://github.com/rajyavardhan26?tab=repositories" target="_blank" rel="noopener noreferrer"><img src="img/now.svg" width="100%" alt="Currently shipping on GitHub"></a>
+
+<img src="img/stats.svg" width="100%" alt="Momentum, made visible — GitHub contribution stats">
+
+<img src="img/heatmap.svg" width="100%" alt="Contribution energy field over the last 6 months">
+
+<a href="mailto:rajyavardhan200@gmail.com" target="_blank" rel="noopener noreferrer"><img src="img/social.svg" width="100%" alt="Open channel — Keep the signal moving"></a>
+
+<p align="center"><sub>redrawn every night by a GitHub Action · <a href="https://github.com/rajyavardhan26" target="_blank" rel="noopener noreferrer">@rajyavardhan26</a></sub></p>
